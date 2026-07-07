@@ -1,0 +1,9 @@
+flowchart LR
+  User[User question] --> Doc[Long document]
+  Doc --> Tree[Build hierarchical tree index]
+  Tree --> Search[LLM tree search]
+  User --> Search
+  Search --> Nodes[Relevant nodes / sections]
+  Nodes --> Context[Extract supporting context]
+  Context --> Answer[Generate answer]
+  Answer --> User

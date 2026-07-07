@@ -1,0 +1,15 @@
+AGENTS.md
+.vscode/*
+.github/*
+__pycache__/*
+*/__pycache__/*
+copilotscripts/*
+data/*
+data/processed/*
+docs/diagrams/parallel-build-sequence.png
+docs/diagrams/parallel-build-sequence.mmd
+docs/diagrams/pipeline.mmd
+docs/diagrams/pipeline.png
+tests/unit/__pycache__/*
+tests/integration/__pycache__/*
+src/models/__pycache__/*
